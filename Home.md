@@ -7,3 +7,6 @@ DIYAutoFeed is an open-source modular automated watering system for indoor garde
 ---
 
 ### Table of Contents
+
+1. [Home](https://github.com/StarlightAutomation/autofeed-backend/wiki)
+2. [Installing](https://github.com/StarlightAutomation/autofeed-backend/wiki/Installing)
