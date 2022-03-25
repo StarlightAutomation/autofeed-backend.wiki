@@ -1,5 +1,4 @@
-### DIYAutoFeed
-An open-source modular automated watering system for indoor gardens.
+DIYAutoFeed is an open-source modular automated watering system for indoor gardens.
 
 ---
 
