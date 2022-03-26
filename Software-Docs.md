@@ -1,4 +1,4 @@
-## Software Overview
+# Software Overview
 
 The DIYAutoFeed OS is responsible for running the applications that control the reservoir and its related devices. The OS is intended to run on a platform such as a Raspberry Pi. Docker images for the client and server are available for both `amd64` and `arm64` architectures.
 
