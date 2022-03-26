@@ -9,3 +9,33 @@ You should set your host timezone during installation. You can SSH into your hos
 ### My schedules aren't running at the right time
 
 Is it possible they're [in the wrong timezone](#my-schedules-are-in-the-wrong-timezone)?
+
+### The app isn't running
+
+Check out the [Troubleshooting](https://github.com/StarlightAutomation/autofeed-backend/wiki/Installing#troubleshooting) section of the installation docs.
+
+### What is the minimum disk space requirement?
+
+You should use an SD card with at least **16 GB** of space. The applications run in docker containers and thus the host will need to pull docker images. These images are between 1 and 2GB in size.
+
+### How do I free up disk space from docker images?
+
+Currently there is no automated way to prune images. You can SSH into your host device and run the following to prune images:
+```
+docker image prune
+```
+
+### Can I use multiple reservoirs with this software?
+
+Yes and no. A single device (such as a raspberry pi) running this software can control **one single reservoir**. However, you can run multiple devices with multiple reservoirs. To avoid hostname collision, be sure to specify different hostnames per device when [flashing the OS image](https://github.com/StarlightAutomation/autofeed-backend/wiki/Installing#flashing-os-image-using-raspberry-pi-imager).
+
+### How do I restart the application(s)?
+
+There are a few ways to "reboot" the app:
+1. Reboot the host machine - SSH into host device and run `sudo reboot`
+2. Restart containers - SSH into host device and run `docker restart autofeed-client` or `docker restart autofeed-server`
+3. Power cycle device - if your device is running in a control box for instance, you can flip the power switch off then back on.
+
+### How do I update the application(s)?
+
+Check out the [Uppdating](https://github.com/StarlightAutomation/autofeed-backend/wiki/Updating) documentation.
